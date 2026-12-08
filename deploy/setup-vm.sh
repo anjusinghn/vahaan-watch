@@ -37,7 +37,7 @@ else
 fi
 
 echo "Cloning repo..."
-git clone https://github.com/kaizen403/carmen-anpr-scanner ~/app
+git clone https://github.com/anjusinghn/vahaan-watch.git ~/app
 cd ~/app
 
 echo "Building C++ binary..."

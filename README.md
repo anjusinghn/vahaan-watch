@@ -26,8 +26,8 @@ fe/
 ### 1. clone and install
 
 ```bash
-git clone https://github.com/kaizen403/carmen-anpr-scanner.git
-cd carmen-anpr-scanner
+git clone https://github.com/anjusinghn/vahaan-watch.git
+cd vahaan-watch
 npm install
 ```
 

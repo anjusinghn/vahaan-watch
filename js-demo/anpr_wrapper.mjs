@@ -3,10 +3,11 @@ import path from "path";
 
 // This wraps the C++ Video SDK binary (which works with your CloudNNC key)
 const CPP_BINARY =
-  "/home/kaizen/sibi/adarecog/sdk_samples/samples/C++/build/05_cloud/cpp_sample_05_cloud";
+  process.env.CARMEN_CPP_BINARY ||
+  path.resolve("sdk_samples/samples/C++/build/05_cloud/cpp_sample_05_cloud");
 const API_KEY = process.argv[2] || "70d0060fbe6e9f2ccaab538facbcb637e40a7555";
 const VIDEO_PATH =
-  process.argv[3] || "/home/kaizen/sibi/adarecog/anpr_1080p.mp4";
+  process.argv[3] || path.resolve("anpr_1080p.mp4");
 const REGION = process.argv[4] || "EUR";
 
 console.log("╔══════════════════════════════════════════════╗");
